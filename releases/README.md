@@ -30,5 +30,7 @@ available from its git tag: open the tag on GitHub and download
 | 1.2.0 | The World on Record | [10.5281/zenodo.24091914](https://doi.org/10.5281/zenodo.24091914) | `v1.2.0` | `v1.2.0/` |
 | 1.2.1 | The World on Record | [10.5281/zenodo.24094834](https://doi.org/10.5281/zenodo.24094834) | `v1.2.1` | `v1.2.1/` |
 | 1.3.0 | Visible States | [10.5281/zenodo.24100866](https://doi.org/10.5281/zenodo.24100866) | `v1.3.0` | `v1.3.0/` |
+| 1.4.0 | Visible States | [10.5281/zenodo.24301441](https://doi.org/10.5281/zenodo.24301441) | `v1.4.0` | none (bundle + repo zip on Zenodo); income column wrong, see 1.4.1 |
+| 1.4.1 | Visible States | [10.5281/zenodo.25109572](https://doi.org/10.5281/zenodo.25109572) | `v1.4.1` | none (bundle + repo zip on Zenodo) |
 
 Files in these folders are never edited after release.

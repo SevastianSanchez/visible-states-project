@@ -1,4 +1,4 @@
-# Visible States — data dictionary (v1.4.0)
+# Visible States — data dictionary (v1.4.1)
 
 Every file in the VSI bundle, and every column in it. Country–years run
 2015–2023 for 197 countries (1,773 country–years). Every table keys on `iso3` +
@@ -19,7 +19,7 @@ One row per country–year (1,773 rows).
 |---|---|
 | `iso3` | ISO 3166-1 alpha-3 country code |
 | `country_name` | Country name |
-| `income_level` | World Bank income group; `Unclassified` where none is given |
+| `income_level` | World Bank income group (OGHIST historical classification); `Unclassified` where the World Bank gives none (Venezuela 2020–2023) |
 | `year` | 2015–2023 |
 | `vsi` | **Visible States Index**: overall reporting, one factor over all 524 series |
 | `vsi_se` | Standard error of `vsi` (posterior standard deviation) |

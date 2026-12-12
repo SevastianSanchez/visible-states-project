@@ -18,12 +18,13 @@ The headline measure is the **Visible States Index (VSI)**: one overall score pe
 
 ### How to cite
 
-> Sanchez, S. (2026). *Visible States: statistical reporting across countries, policy sectors, and time* (v1.4.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23997606
+> Sanchez, S. (2026). *Visible States: statistical reporting across countries, policy sectors, and time* (v1.4.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23997606
 
 Use the **concept DOI** above when referring to the dataset generally — it always resolves to the newest version. Cite the **version DOI** for the release your analysis actually used, so your results stay reproducible after later versions change the scores:
 
 | Release | Version DOI | Published as |
 |---|---|---|
+| v1.4.1 | [10.5281/zenodo.25109572](https://doi.org/10.5281/zenodo.25109572) | Visible States (corrects income groups) |
 | v1.4.0 | [10.5281/zenodo.24301441](https://doi.org/10.5281/zenodo.24301441) | Visible States |
 | v1.3.0 | [10.5281/zenodo.24100866](https://doi.org/10.5281/zenodo.24100866) | Visible States |
 | v1.2.1 | [10.5281/zenodo.24094834](https://doi.org/10.5281/zenodo.24094834) | The World on Record |
