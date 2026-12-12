@@ -31,17 +31,17 @@ out     <- here("_release", TAG)
 dir.create(out, recursive = TRUE, showWarnings = FALSE)
 say <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n", sep = "")
 
-lab <- unique(fread(here("docs/vsi_scores.csv"))[, .(iso3, country_name, income_level)])
+lab <- unique(fread(here("docs/vsi_scores.csv"))[, .(iso3, year, country_name, income_level)])   # income varies by year
 SDG <- unique(fread(here("docs/vsi_goal_scores.csv"))[, .(goal, goal_name)])
 
 # ---- scores ------------------------------------------------------------------
-v <- merge(fread(here("01_data/vsi_scores/vsi/irt_vsi_scores.csv")), lab, by = "iso3", all.x = TRUE)
+v <- merge(fread(here("01_data/vsi_scores/vsi/irt_vsi_scores.csv")), lab, by = c("iso3", "year"), all.x = TRUE)
 setcolorder(v, c("iso3", "country_name", "income_level", "year", "vsi", "vsi_se"))
 fwrite(v[order(iso3, year)], file.path(out, "vsi_scores.csv"))
 
 layer <- function(scores, health, val, se) {
   s <- fread(here(scores)); h <- fread(here(health))
-  s <- merge(s, lab, by = "iso3", all.x = TRUE)
+  s <- merge(s, lab, by = c("iso3", "year"), all.x = TRUE)
   s <- merge(s, SDG, by = "goal", all.x = TRUE)
   s <- merge(s, h[, .(goal, status = release)], by = "goal", all.x = TRUE)
   setcolorder(s, c("iso3", "country_name", "income_level", "year", "goal", "goal_name", val, se, "status"))
